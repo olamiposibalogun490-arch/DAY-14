@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: aliceblue;
+    border: 10px;
+}
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color:burlywood ;
+    color: black;
+    padding: 20px;
+    align-content: center;
+}
+.navbar a{
+    text-decoration: underline;
+    font-weight: 700;
+    margin: 10;
+    background-color: bisque;
+}
+section{
+    text-align: center;
+    background-color: blanchedalmond;
+    width: 500px;
+    margin: auto;
+    border-radius: 10px;
+    padding: 50px;
+}
+h1 h2{
+    text-decoration: underline;
+}
+.text{
+    color: black;
+    background-color: yellow;
+    font-style: oblique;
+    display: inline;
+}
+h1{
+    text-align: center;
+}
+.nav{
+    text-align: center;
+}
+.backtotop{
+    position: fixed;
+    background-color: cornsilk;
+    text-decoration: underline;
+    width: 20px;
+    height: 20px;
+    border-radius: 8px;
+    width: 500px;
+}
